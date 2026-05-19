@@ -1,0 +1,11 @@
+#include <iostream>
+#include <map>
+#include <string>
+#include <cctype>  // for toupper
+
+using namespace std;
+
+int main() {
+    // Morse code dictionary
+    map<char, string> morse = {
+        {'A', ".-"},   {'B
